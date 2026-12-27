@@ -1,7 +1,7 @@
-# MIPS 2026
+# Mongolian Intercollegiate Programming Contest 2026
 
-- **Date:** TBA
-- **Participants:** TBA
+- **Date:** 27 December 2026, 10:15-15:15 (Ulaanbaatar)
+- **Teams:** 30
 
 ## Problems
 

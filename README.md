@@ -1,6 +1,6 @@
 # MIPS Archive
 
-Problems, author's solutions and results of the MIPS contest, archived by year.
+Problems, author's solutions and results of the Mongolian Intercollegiate Programming Contest (MIPC), archived by year.
 
 | Year | Problems | Results |
 | --- | --- | --- |
