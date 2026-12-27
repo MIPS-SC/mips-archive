@@ -1,11 +1,9 @@
-# A. Title
+# A. Алга болдог "rune"
 
-**Author:** TBA
+- **Time limit:** 2 s
+- **Memory limit:** 256 MB
 
-## Statement
-
-TBA
-
-## Solution
-
-The author's solution is in [solution](solution/).
+- [Statement (PDF)](problem.pdf)
+- [Samples](samples/)
+- [Judge tests](tests.zip) (34)
+- Author's solution: not added yet

@@ -13,7 +13,10 @@ Problems, author's solutions and results of the Mongolian Intercollegiate Progra
 ├── README.md
 ├── problems/
 │   └── A/
-│       ├── README.md     # problem statement
+│       ├── README.md     # limits and links
+│       ├── problem.pdf   # statement
+│       ├── samples/
+│       ├── tests.zip     # judge tests
 │       └── solution/     # author's solution
 └── results/
 ```

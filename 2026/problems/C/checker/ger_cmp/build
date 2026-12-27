@@ -1,0 +1,5 @@
+#!/bin/sh
+set -eu
+checker_dir=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+cd "$checker_dir"
+exec g++ -std=c++17 -O2 -Wall -Wextra -pedantic ger_domjudge_checker.cpp -o run
